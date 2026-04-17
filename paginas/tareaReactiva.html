@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width='device-width', initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @media  (min-width:768px) and (max-width:960px){
+body {
+    display: flex;        
+    justify-content: center; 
+    align-items: center;      
+    min-height: 100vh;    
+    margin: 0; 
+}
+        .papi{border: transparent;padding: 2vh;border-radius: 10px;display: grid;grid-template-areas:
+            "lovely  article "
+            "others  contact";width: 113vh;gap: 5px;}
+        .lovely {border: 1px solid #18769c;background-color:#cfe8dc;border-radius: 5px;grid-area: lovely;padding: 10px;}
+        .article{grid-area: article;width: 80vh;margin-left: 10px;margin-top:1.7vh;}
+        .others{grid-area: others;margin-top: 10px;width: 28vh;height: 23vh;justify-content: left;;font-size: 15px;margin-bottom: 2vh;margin-left: 0;border-right: 0.3vh solid gray;height: 21.8vh;text-align: ;}
+        .contact{border: 1px solid #18769c;background-color: #cfe8dc;border-radius: 5px;grid-area: contact;width: 80vh;padding: 1vh;margin-left: 1vh;height: 19.6vh;margin-top: 1.5vh;}
+        span{font-weight: bold;font-family: sans-serif;}
+        }
+        @media  (min-width:961px){
+body {
+
+    display: flex;        
+    justify-content: center; 
+    align-items: center;
+    height: 85vh;      
+}
+        .papi{border: transparent;padding: 3vh;border-radius: 10px;display: grid;grid-template-areas:
+            "lovely lovely lovely "
+            "others article article"
+            "contact contact contact";width: 113vh;gap: 5px;height: 50vh;}
+        .lovely {border: 1px solid #18769c;background-color:#cfe8dc;border-radius: 5px;grid-area: lovely;padding: 10px;}
+        .article{grid-area: article;width: 80vh;margin-left: 10px;margin-top:1.7vh;}
+        .others{grid-area: others;margin-top: 10px;width: 30vh;justify-content: left;;font-size: 15px;margin-bottom: 2vh;margin-left: 0;border-right: 0.3vh solid gray; padding: 10px;}
+        .contact{border: 1px solid #18769c;background-color: #cfe8dc;border-radius: 5px;grid-area: contact;padding: 1vh;margin-left: 1vh;}
+        span{font-weight: bold;font-family: sans-serif;}
+        }
+        @media  (max-width:767px){
+body {
+
+    display: flex;        
+    justify-content: center; 
+    align-items: center;
+    height: 70vh;    
+}
+        .papi{border: none;padding: 3vh;border-radius: 10px;display: grid;grid-template-areas:
+            "lovely"
+            "others"
+            "article"
+            "contact";width: 113vh;gap: 5px;height: 50vh;align-items: center;margin-left: 1vh;}
+        .lovely {border: 1px solid #18769c;background-color:#cfe8dc;border-radius: 5px;grid-area: lovely;padding: 10px;text-align: center;}
+        .article{grid-area: article;width: 100vh;margin-left: 10px;text-align: center;}
+        .others{grid-area: others;margin-top: 10px;width: 100vh;justify-content: left;font-size: 15px;margin-bottom: 2vh;margin-left: 0;text-align: center;}
+        .contact{border: 1px solid #18769c;background-color: #cfe8dc;border-radius: 5px;grid-area: contact;padding: 1vh;margin-left: 1vh;text-align: center;}
+        span{font-weight: bold;font-family: sans-serif;}
+        .trans{border: none;grid-area: trans;margin-left: 0;gap: 0;}
+
+        }
+    </style>
+</head>
+<body>
+    <div class="papi">
+        <div class="lovely">This is my lovely blog</div>
+        <div class="article"><span>My article</span><p>Duis felis orci, pulvinar id metus ut, rutrum luctus orci. Cras porttitor imperdiet nunc, at ultricies tellus 
+laoreet sit amet. Sed auctor cursus massa at porta. Integer ligula ipsum, tristique sit amet orci vel, viverra
+egestas ligula. Curabitur vehicula tellus neque, ac ornare ex malesuada et. In vitae convallis lacus.
+Aliquam erat volutpat. Suspendisse ac imperdiet turpis. Aenean finibus sollicitudin eros pharetra congue.
+Duis ornare egestas augue ut luctus. Proin blandit quam nec lacus varius commodo et a urna. Ut id
+ornare felis, eget fermentum sapien.</p>
+<p>Nam vulputate diam nec tempor bibendum. Donec luctus augue eget malesuada ultrices. Phasellus
+turpis est, posuere sit amet dapibus ut, facilisis sed est. Nam id risus quis ante semper consectetur eget
+aliquam lorem. Vivamus tristique elit dolor, sed pretium metus suscipit vel. Mauris ultricies lectus sed
+lobortis finibus. Vivamus eu urna eget velit cursus viverra quis vestibulum sem. Aliquam tincidunt eget
+purus in interdum. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus
+mus.</p></div>
+        <div class="others"><span>Other things</span><p>Nam vulputate diam nec tempor bibendum. Donec luctus augue eget malesuada ultrices. Phasellus
+turpis est, posuere sit amet dapibus ut, facilisis sed est.</p></div>
+        <div class="contact">Contact me@mysite.com</div>
+
+    </div>
+</body>
+</html> 
